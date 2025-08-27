@@ -1,0 +1,13 @@
+{
+  "generator-ui5-project": {
+    "namespaceUI5": "sap.review",
+    "projectName": "project",
+    "uimoduleName": "app",
+    "enableFPM": false,
+    "platform": "Static webserver",
+    "ui5Libs": "Content delivery network (OpenUI5)",
+    "newDir": true,
+    "initRepo": true,
+    "projectId": "sap.review.project"
+  }
+}
