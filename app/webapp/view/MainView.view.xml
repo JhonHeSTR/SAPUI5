@@ -1,7 +1,30 @@
-<mvc:View controllerName="app.controller.MainView"
-    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
-    xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
-        <content />
+<mvc:View
+    controllerName="app.controller.MainView"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+    >
+        <content>
+            <HBox id="counter" justifyContent="SpaceAround" alignItems="Center">
+                <Button
+                    id="btn-increment"
+                    text="+"
+                    press=".increment"
+                />
+                <Text
+                    id="txt-counter"
+                    text="{/counter}"
+                />
+                <Button
+                    id="btn-decrement"
+                    text="-"
+                    press=".decrement"
+                />
+            </HBox>
+        </content>
     </Page>
 </mvc:View>
