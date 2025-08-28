@@ -1,0 +1,67 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Carlos Pérez",
+            "email": "carlos.perez@example.com",
+            "role": "Admin",
+            "address": {
+                "street": "Calle 123",
+                "city": "Bogotá",
+                "country": "Colombia"
+            },
+            "projects": [
+                {
+                    "id": "P01",
+                    "name": "Migración SAP"
+                },
+                {
+                    "id": "P02",
+                    "name": "Portal Clientes"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Ana Gómez",
+            "email": "ana.gomez@example.com",
+            "role": "User",
+            "address": {
+                "street": "Av. Central 45",
+                "city": "Medellín",
+                "country": "Colombia"
+            },
+            "projects": [
+                {
+                    "id": "P03",
+                    "name": "App Móvil Ventas"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Luis Martínez",
+            "email": "luis.martinez@example.com",
+            "role": "Manager",
+            "address": {
+                "street": "Cra. 50 #20",
+                "city": "Cali",
+                "country": "Colombia"
+            },
+            "projects": [
+                {
+                    "id": "P04",
+                    "name": "BI Dashboard"
+                },
+                {
+                    "id": "P05",
+                    "name": "Integración SAP HANA"
+                },
+                {
+                    "id": "P06",
+                    "name": "Machine Learning PoC"
+                }
+            ]
+        }
+    ]
+}

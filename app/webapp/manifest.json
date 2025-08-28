@@ -50,6 +50,10 @@
                 "settings": {
                     "bundleName": "app.i18n.i18n"
                 }
+            },
+            "data": {
+                "type": "sap.ui.model.json.JSONModel",
+                "uri": "model/Data.json"
             }
         },
         "resources": {
